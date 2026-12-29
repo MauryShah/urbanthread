@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="UrbanThread fictional streetwear storefront — explore oversized tees and a demo shopping experience."><title>UrbanThread | Everyday streetwear</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a href="#" class="wordmark">UrbanThread<sup>✳</sup></a><nav><a href="#collection">Shop</a><button onclick="studio(0)">View in 3D</button><a href="#about">Our story</a></nav><div class="actions"><button onclick="guest()" class="guest">Guest</button><button class="bag" id="bag">Bag <span id="count">0</span></button></div></header>
+<main><section class="hero"><div class="herocopy"><p class="eyebrow">AHMEDABAD, INDIA &nbsp; / &nbsp; OVERSIZED TEES</p><h1>OFF DUTY.</h1><a class="solid" href="#collection">Shop the drop</a></div></section>
+<section class="collection" id="collection"><div class="sectionhead"><h2>The collection</h2><div class="filters" aria-label="Filter collection"><button data-filter="all" class="active">All tees</button><button data-filter="essential">Essentials</button><button data-filter="graphic">Graphic tees</button></div></div><div id="products" class="products"></div></section>
+<section id="about" class="about"><div><p class="eyebrow">URBANTHREAD / INDIA</p><h2>From the streets<br>of Ahmedabad.</h2></div><div><p>The hard shadows of concrete terraces, the chalk white of afternoon light and the charcoal of the streets after dark inspired our first six tees.</p><p>UrbanThread is a fictional store created by Maurya Shah for a performance marketing portfolio. Checkout is simulated. No payments or deliveries.</p></div></section>
+</main>
+<footer><div><a class="wordmark" href="#">URBAN<span>THREAD.</span></a><p>Concept store · India · INR</p></div><div><a href="#collection">Shop collection</a><a href="/api/owner">Owner sign-in</a></div></footer>
+<dialog id="modal" aria-label="Shopping dialog"><div id="modalContent"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="studio.js"></script><script src="app.js"></script></body></html>
